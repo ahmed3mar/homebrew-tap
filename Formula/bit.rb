@@ -1,27 +1,27 @@
 class Bit < Formula
   desc "Coding agent with a CLI, TUI, server and desktop app"
   homepage "https://github.com/ahmed3mar/bit"
-  version "0.0.20"
+  version "0.0.21"
 
   on_macos do
     on_arm do
-      url "https://github.com/ahmed3mar/bit/releases/download/v0.0.20/bit-0.0.20-macos-arm64.tar.gz"
-      sha256 "5dd2104a31489762851893a36990424f0a1e1e42bd4477ff9f0b2d987343ba69"
+      url "https://github.com/ahmed3mar/bit/releases/download/v0.0.21/bit-0.0.21-macos-arm64.tar.gz"
+      sha256 "71091eacd0991b108960bcbd13171ae52c04f6a3de783ce23ae3f45f1f554eca"
     end
     on_intel do
-      url "https://github.com/ahmed3mar/bit/releases/download/v0.0.20/bit-0.0.20-macos-x64.tar.gz"
-      sha256 "cbc4d1a5e8a23248a8fe7fa63f4a8ce78ed7287e4d9be4d89581fbf13743ae53"
+      url "https://github.com/ahmed3mar/bit/releases/download/v0.0.21/bit-0.0.21-macos-x64.tar.gz"
+      sha256 "123bf0574ea49a24f34f1ace92e52052ad84c6efe117a0ee641c83eb8ce25500"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ahmed3mar/bit/releases/download/v0.0.20/bit-0.0.20-linux-arm64.tar.gz"
-      sha256 "1b275548f8e9cc0db221213993371cd846c0068990ceaa7d98ecc1d8745a40cb"
+      url "https://github.com/ahmed3mar/bit/releases/download/v0.0.21/bit-0.0.21-linux-arm64.tar.gz"
+      sha256 "24597e759c322bf8ffba8da0562a33dc014a583511d99f1ca0a9a9cd412a3c7c"
     end
     on_intel do
-      url "https://github.com/ahmed3mar/bit/releases/download/v0.0.20/bit-0.0.20-linux-x64.tar.gz"
-      sha256 "ff43d0f606898e1e0addf462016093a76019c423f6cc52cc467283d091167ae7"
+      url "https://github.com/ahmed3mar/bit/releases/download/v0.0.21/bit-0.0.21-linux-x64.tar.gz"
+      sha256 "a9804954ae9554669e229f3c9f9e5badb672fd83388cb2dd0ddbfcb749dd6ac4"
     end
   end
 
